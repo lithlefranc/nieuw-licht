@@ -2,7 +2,7 @@
 # Installeren: pip install -r requirements.txt
 # (of met conda: conda env create -f environment.yml)
 #
-# Dit bestand dekt ook de NER-nabewerking (scripts/H4/4.1_ner_nabewerking).
+# Dit bestand dekt ook de NER-nabewerking (src/H4/4.1_ner_nabewerking).
 # basis
 numpy==1.26.4
 pandas==2.2.3
@@ -41,7 +41,7 @@ RapidFuzz==3.12.1
 ephem==4.2
 # taalmodel (alleen voor het ophalen van annotaties)
 anthropic==0.94.0
-# NER-nabewerking (scripts/H4/4.1_ner_nabewerking)
+# NER-nabewerking (src/H4/4.1_ner_nabewerking)
 # exacte versies niet bijgehouden; dit zijn minimumversies
 torch>=2.0
 transformers>=4.30
